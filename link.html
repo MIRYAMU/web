@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Well Known Apps</title>
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f0f2f5;
+      text-align: center;
+      padding: 50px;
+    }
+    h2 {
+      color: #333;
+      margin-bottom: 20px;
+    }
+    .app-container {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+    .app-link {
+      text-decoration: none;
+      color: white;
+      font-size: 18px;
+      font-weight: bold;
+      padding: 15px 25px;
+      border-radius: 10px;
+      transition: 0.3s;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .app-link:hover {
+      opacity: 0.8;
+      transform: scale(1.05);
+    }
+    /* App-specific colors */
+    .google { background: #4285F4; }
+    .facebook { background: #1877F2; }
+    .instagram { background: #E1306C; }
+    .twitter { background: #1DA1F2; }
+    .youtube { background: #FF0000; }
+    .whatsapp { background: #25D366; }
+  </style>
+</head>
+<body>
+  <h2>Popular Apps</h2>
+  <div class="app-container">
+    <a href="https://www.google.com" target="_blank" class="app-link google">
+      <i class="fab fa-google"></i> Google
+    </a>
+    <a href="https://www.facebook.com" target="_blank" class="app-link facebook">
+      <i class="fab fa-facebook"></i> Facebook
+    </a>
+    <a href="https://www.instagram.com" target="_blank" class="app-link instagram">
+      <i class="fab fa-instagram"></i> Instagram
+    </a>
+    <a href="https://www.twitter.com" target="_blank" class="app-link twitter">
+      <i class="fab fa-twitter"></i> Twitter (X)
+    </a>
+    <a href="https://www.youtube.com" target="_blank" class="app-link youtube">
+      <i class="fab fa-youtube"></i> YouTube
+    </a>
+    <a href="https://www.whatsapp.com" target="_blank" class="app-link whatsapp">
+      <i class="fab fa-whatsapp"></i> WhatsApp
+    </a>
+  </div>
+</body>
+</html>
